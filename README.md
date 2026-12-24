@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Sokirlov
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00ADB5\&size=28\&center=true\&vCenter=true\&width=800\&lines=AI+Python+Backend+Developer;High-Load+Systems+Engineer;Async+%7C+Distributed+Architecture;FastAPI+%7C+Django+%7C+Kafka+%7C+N8N)
+![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00ADB5\&size=28\&center=true\&vCenter=true\&width=800\&lines=AI+Python+FullStack+Developer;High-Load+Systems+Engineer;Async+%7C+Distributed+Architecture;FastAPI+%7C+Django+%7C+Kafka+%7C+N8N)
 
 🚀 Backend Developer focused on **high-load backend systems, distributed architectures and event-driven services**.
 
